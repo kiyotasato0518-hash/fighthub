@@ -1,0 +1,187 @@
+[
+  {
+    "id": "asakura-mikuru",
+    "name": "朝倉未来",
+    "nameKana": "あさくらみくる",
+    "nameEn": "Mikuru Asakura",
+    "nickname": "路上の伝説",
+    "weightClass": "フェザー級",
+    "record": { "wins": 21, "losses": 5, "draws": 0, "nc": 0 },
+    "nationality": "日本",
+    "gym": "トライフォース赤坂",
+    "style": "MMA",
+    "height": 177,
+    "reach": 178,
+    "birthdate": "1992-07-15",
+    "recentFights": [
+      { "result": "win", "opponent": "斎藤裕", "method": "判定（3-0）", "round": 3, "date": "2026-03-15", "event": "RIZIN.48" },
+      { "result": "loss", "opponent": "牛久絢太郎", "method": "判定（1-2）", "round": 3, "date": "2025-12-31", "event": "RIZIN.47" }
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "horiguchi-kyoji",
+    "name": "堀口恭司",
+    "nameKana": "ほりぐちきょうじ",
+    "nameEn": "Kyoji Horiguchi",
+    "nickname": "スーパーフライ",
+    "weightClass": "バンタム級",
+    "record": { "wins": 35, "losses": 5, "draws": 0, "nc": 0 },
+    "nationality": "日本",
+    "gym": "アメリカン・トップチーム",
+    "style": "空手・MMA",
+    "height": 165,
+    "reach": 167,
+    "birthdate": "1990-10-12",
+    "recentFights": [
+      { "result": "win", "opponent": "金太郎", "method": "KO", "round": 2, "date": "2026-03-15", "event": "RIZIN.48" }
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "hiramoto-ren",
+    "name": "平本蓮",
+    "nameKana": "ひらもとれん",
+    "nameEn": "Ren Hiramoto",
+    "weightClass": "フェザー級",
+    "record": { "wins": 6, "losses": 2, "draws": 0, "nc": 0 },
+    "nationality": "日本",
+    "gym": "BLUE DOG GYM",
+    "style": "キックボクシング・MMA",
+    "height": 178,
+    "reach": 180,
+    "birthdate": "1998-06-27",
+    "recentFights": [
+      { "result": "win", "opponent": "YA-MAN", "method": "KO", "round": 1, "date": "2025-12-31", "event": "RIZIN.47" }
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "kleber-koike",
+    "name": "クレベル・コイケ",
+    "nameKana": "くれべるこいけ",
+    "nameEn": "Kleber Koike Erbst Mitsueashi",
+    "weightClass": "フェザー級",
+    "record": { "wins": 36, "losses": 5, "draws": 1, "nc": 0 },
+    "nationality": "ブラジル",
+    "gym": "ボンサイ柔術",
+    "style": "柔術",
+    "height": 175,
+    "reach": 176,
+    "birthdate": "1989-10-16",
+    "recentFights": [
+      { "result": "win", "opponent": "摩嶋一整", "method": "三角絞め", "round": 1, "date": "2026-03-15", "event": "RIZIN.48" }
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "suzuki-chihiro",
+    "name": "鈴木千裕",
+    "nameKana": "すずきちひろ",
+    "nameEn": "Chihiro Suzuki",
+    "nickname": "チャンネル",
+    "weightClass": "フェザー級",
+    "record": { "wins": 12, "losses": 3, "draws": 0, "nc": 0 },
+    "nationality": "日本",
+    "gym": "KRAZY BEE",
+    "style": "キックボクシング・MMA",
+    "height": 178,
+    "reach": 179,
+    "birthdate": "1999-09-17",
+    "recentFights": [
+      { "result": "win", "opponent": "ヴガール・ケラモフ", "method": "TKO", "round": 2, "date": "2025-12-31", "event": "RIZIN.47" }
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "noiri-masaaki",
+    "name": "野杁正明",
+    "nameKana": "のいりまさあき",
+    "nameEn": "Masaaki Noiri",
+    "weightClass": "スーパーライト級",
+    "record": { "wins": 48, "losses": 10, "draws": 0, "nc": 0 },
+    "nationality": "日本",
+    "gym": "名古屋JKファクトリー",
+    "style": "キックボクシング",
+    "height": 178,
+    "reach": 180,
+    "birthdate": "1994-08-20",
+    "recentFights": [
+      { "result": "win", "opponent": "林健太", "method": "判定（3-0）", "round": 3, "date": "2026-04-20", "event": "K-1 WORLD GP" }
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "ushiku-juntaro",
+    "name": "牛久絢太郎",
+    "nameKana": "うしくじゅんたろう",
+    "nameEn": "Juntaro Ushiku",
+    "weightClass": "フェザー級",
+    "record": { "wins": 14, "losses": 5, "draws": 0, "nc": 1 },
+    "nationality": "日本",
+    "gym": "BRAVE",
+    "style": "レスリング・MMA",
+    "height": 172,
+    "reach": 173,
+    "birthdate": "1995-01-20",
+    "recentFights": [
+      { "result": "win", "opponent": "朝倉未来", "method": "判定（2-1）", "round": 3, "date": "2025-12-31", "event": "RIZIN.47" }
+    ],
+    "isFeatured": false
+  },
+  {
+    "id": "sato-ten",
+    "name": "佐藤天",
+    "nameKana": "さとうてん",
+    "nameEn": "Ten Sato",
+    "weightClass": "ウェルター級",
+    "record": { "wins": 18, "losses": 4, "draws": 0, "nc": 0 },
+    "nationality": "日本",
+    "gym": "チームアルファメール",
+    "style": "MMA",
+    "height": 180,
+    "reach": 183,
+    "birthdate": "1994-03-10",
+    "recentFights": [
+      { "result": "win", "opponent": "マックス・グリフィン", "method": "判定（3-0）", "round": 3, "date": "2026-02-08", "event": "UFC Fight Night" }
+    ],
+    "isFeatured": false
+  },
+  {
+    "id": "hamasaki-ayaka",
+    "name": "浜崎朱加",
+    "nameKana": "はまさきあやか",
+    "nameEn": "Ayaka Hamasaki",
+    "weightClass": "女子スーパーアトム級",
+    "record": { "wins": 25, "losses": 5, "draws": 0, "nc": 0 },
+    "nationality": "日本",
+    "gym": "AACC",
+    "style": "レスリング・MMA",
+    "height": 155,
+    "reach": 157,
+    "birthdate": "1982-09-25",
+    "recentFights": [
+      { "result": "win", "opponent": "アム・ザ・ロケット", "method": "腕十字固め", "round": 2, "date": "2026-03-15", "event": "RIZIN.48" }
+    ],
+    "isFeatured": false
+  },
+  {
+    "id": "asakura-kai",
+    "name": "朝倉海",
+    "nameKana": "あさくらかい",
+    "nameEn": "Kai Asakura",
+    "nickname": "ザ・サンダー",
+    "weightClass": "バンタム級",
+    "record": { "wins": 21, "losses": 5, "draws": 0, "nc": 0 },
+    "nationality": "日本",
+    "gym": "トライフォース赤坂",
+    "style": "MMA",
+    "height": 172,
+    "reach": 174,
+    "birthdate": "1993-10-31",
+    "recentFights": [
+      { "result": "loss", "opponent": "アレクサンドル・パントーハ", "method": "KO", "round": 2, "date": "2024-10-13", "event": "UFC 307" }
+    ],
+    "isFeatured": true
+  }
+]

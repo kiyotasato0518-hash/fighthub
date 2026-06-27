@@ -1,65 +1,83 @@
-import Image from "next/image";
+import Link from 'next/link'
+import { getUpcomingEvents } from '@/lib/getEvents'
+import { getFeaturedFighters } from '@/lib/getFighters'
+import EventCard from '@/components/events/EventCard'
+import PromotionBadge from '@/components/common/PromotionBadge'
+import CountdownTimer from '@/components/events/CountdownTimer'
 
-export default function Home() {
+export default function HomePage() {
+  const upcomingEvents = getUpcomingEvents(6)
+  const featuredFighters = getFeaturedFighters(8)
+  const nextEvent = upcomingEvents[0]
+  const nextMainBout = nextEvent?.bouts.find(b => b.isMainEvent)
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
+    <div>
+      {nextEvent && (
+        <section className="bg-[#003087] text-white py-12">
+          <div className="max-w-6xl mx-auto px-4 text-center">
+            <PromotionBadge promotion={nextEvent.promotion} />
+            <h1 className="text-3xl md:text-4xl font-bold mt-3">{nextEvent.title}</h1>
+            <p className="text-gray-300 mt-2">{nextEvent.venue}（{nextEvent.prefecture}）</p>
+            <CountdownTimer targetDate={nextEvent.date} />
+            {nextMainBout && (
+              <div className="mt-6">
+                <p className="text-sm text-gray-400">メインイベント</p>
+                <p className="text-2xl font-bold mt-1">
+                  {nextMainBout.fighter1} vs {nextMainBout.fighter2}
+                </p>
+                {nextMainBout.isTitle && nextMainBout.titleName && (
+                  <p className="text-[#CC0000] text-sm mt-1">{nextMainBout.titleName}</p>
+                )}
+              </div>
+            )}
+            <Link
+              href={`/events/${nextEvent.id}`}
+              className="inline-block mt-6 bg-[#CC0000] text-white px-6 py-3 rounded font-bold hover:bg-red-700 transition-colors"
             >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
+              チケット・PPV情報を見る
+            </Link>
+          </div>
+        </section>
+      )}
+
+      <section className="max-w-6xl mx-auto px-4 py-10">
+        <div className="flex items-center justify-between mb-6">
+          <h2 className="text-2xl font-bold">直近のイベント</h2>
+          <Link href="/events" className="text-sm text-[#003087] hover:underline">すべて見る →</Link>
+        </div>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          {upcomingEvents.map(event => (
+            <EventCard key={event.id} event={event} />
+          ))}
+        </div>
+      </section>
+
+      <section className="max-w-6xl mx-auto px-4 pb-10">
+        <h2 className="text-2xl font-bold mb-6">注目の選手</h2>
+        <div className="flex gap-4 overflow-x-auto pb-4">
+          {featuredFighters.map(fighter => (
+            <div
+              key={fighter.id}
+              className="bg-white rounded-lg shadow-sm border border-gray-200 p-4 min-w-[180px] flex-shrink-0"
             >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+              <div className="w-16 h-16 bg-[#F0F2F5] rounded-full mx-auto mb-3 flex items-center justify-center text-2xl font-bold text-[#003087]">
+                {fighter.name.charAt(0)}
+              </div>
+              <p className="font-bold text-sm text-center">{fighter.name}</p>
+              {fighter.nickname && (
+                <p className="text-xs text-[#666666] text-center mt-0.5">{fighter.nickname}</p>
+              )}
+              <p className="text-xs text-[#666666] text-center mt-1">
+                {fighter.record.wins}勝 {fighter.record.losses}敗 {fighter.record.draws}分
+              </p>
+              <p className="text-xs text-center mt-1">
+                <span className="text-[#666666]">{fighter.weightClass}</span>
+              </p>
+            </div>
+          ))}
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
+      </section>
     </div>
-  );
+  )
 }

@@ -1,0 +1,197 @@
+[
+  {
+    "id": "rizin-50",
+    "title": "RIZIN.50",
+    "promotion": "RIZIN",
+    "date": "2026-09-20T15:00:00+09:00",
+    "venue": "さいたまスーパーアリーナ",
+    "prefecture": "埼玉",
+    "status": "upcoming",
+    "bouts": [
+      {
+        "fighter1": "朝倉未来",
+        "fighter2": "牛久絢太郎",
+        "weightClass": "フェザー級",
+        "isMainEvent": true,
+        "isTitle": false
+      },
+      {
+        "fighter1": "クレベル・コイケ",
+        "fighter2": "鈴木千裕",
+        "weightClass": "フェザー級",
+        "isMainEvent": false
+      },
+      {
+        "fighter1": "堀口恭司",
+        "fighter2": "扇久保博正",
+        "weightClass": "バンタム級",
+        "isMainEvent": false
+      }
+    ],
+    "ticketServices": [
+      { "name": "イープラス", "url": "https://eplus.jp/rizin50/" },
+      { "name": "チケットぴあ", "url": "https://t.pia.jp/pia/event/rizin50/" }
+    ],
+    "ppvServices": [
+      {
+        "name": "ABEMA",
+        "url": "https://abema.tv/video/title/rizin50",
+        "price": 2500,
+        "isSubscription": false
+      },
+      {
+        "name": "U-NEXT",
+        "url": "https://video.unext.jp/title/rizin50",
+        "price": 2990,
+        "isSubscription": true
+      }
+    ]
+  },
+  {
+    "id": "k1-wgp-2026",
+    "title": "K-1 WORLD GP 2026",
+    "promotion": "K-1",
+    "date": "2026-10-12T13:00:00+09:00",
+    "venue": "東京体育館",
+    "prefecture": "東京",
+    "status": "upcoming",
+    "bouts": [
+      {
+        "fighter1": "野杁正明",
+        "fighter2": "ゴンナパー・ウィラサクレック",
+        "weightClass": "スーパーライト級",
+        "isMainEvent": true,
+        "isTitle": true,
+        "titleName": "K-1スーパーライト級タイトルマッチ"
+      },
+      {
+        "fighter1": "朝久泰央",
+        "fighter2": "軍司泰斗",
+        "weightClass": "フェザー級",
+        "isMainEvent": false
+      }
+    ],
+    "ticketServices": [
+      { "name": "チケットぴあ", "url": "https://t.pia.jp/pia/event/k1wgp2026/" }
+    ],
+    "ppvServices": [
+      {
+        "name": "ABEMA",
+        "url": "https://abema.tv/video/title/k1wgp2026",
+        "price": 1500,
+        "isSubscription": false
+      }
+    ]
+  },
+  {
+    "id": "ufc-305",
+    "title": "UFC 305",
+    "promotion": "UFC",
+    "date": "2026-08-17T10:00:00+09:00",
+    "venue": "T-Mobile Arena",
+    "prefecture": "ラスベガス",
+    "status": "upcoming",
+    "bouts": [
+      {
+        "fighter1": "アレックス・ペレイラ",
+        "fighter2": "マゴメド・アンカラエフ",
+        "weightClass": "ライトヘビー級",
+        "isMainEvent": true,
+        "isTitle": true,
+        "titleName": "UFCライトヘビー級タイトルマッチ"
+      },
+      {
+        "fighter1": "佐藤天",
+        "fighter2": "ジルベルト・ドゥリーニョ・バーンズ",
+        "weightClass": "ウェルター級",
+        "isMainEvent": false
+      }
+    ],
+    "ticketServices": [],
+    "ppvServices": [
+      {
+        "name": "WOWOW",
+        "url": "https://www.wowow.co.jp/ufc305",
+        "price": 2530,
+        "isSubscription": true
+      }
+    ]
+  },
+  {
+    "id": "rizin-landmark-10",
+    "title": "RIZIN LANDMARK 10",
+    "promotion": "RIZIN",
+    "date": "2026-08-03T16:00:00+09:00",
+    "venue": "大阪城ホール",
+    "prefecture": "大阪",
+    "status": "upcoming",
+    "bouts": [
+      {
+        "fighter1": "平本蓮",
+        "fighter2": "斎藤裕",
+        "weightClass": "フェザー級",
+        "isMainEvent": true,
+        "isTitle": false
+      },
+      {
+        "fighter1": "元谷友貴",
+        "fighter2": "井上直樹",
+        "weightClass": "バンタム級",
+        "isMainEvent": false
+      }
+    ],
+    "ticketServices": [
+      { "name": "イープラス", "url": "https://eplus.jp/rizin-lm10/" }
+    ],
+    "ppvServices": [
+      {
+        "name": "ABEMA",
+        "url": "https://abema.tv/video/title/rizin-lm10",
+        "price": 2500,
+        "isSubscription": false
+      }
+    ]
+  },
+  {
+    "id": "rizin-49",
+    "title": "RIZIN.49",
+    "promotion": "RIZIN",
+    "date": "2026-07-13T15:00:00+09:00",
+    "venue": "マリンメッセ福岡",
+    "prefecture": "福岡",
+    "status": "upcoming",
+    "bouts": [
+      {
+        "fighter1": "武田光司",
+        "fighter2": "萩原京平",
+        "weightClass": "ライト級",
+        "isMainEvent": true,
+        "isTitle": false
+      },
+      {
+        "fighter1": "浜崎朱加",
+        "fighter2": "パク・シウ",
+        "weightClass": "女子スーパーアトム級",
+        "isMainEvent": false
+      }
+    ],
+    "ticketServices": [
+      { "name": "イープラス", "url": "https://eplus.jp/rizin49/" },
+      { "name": "チケットぴあ", "url": "https://t.pia.jp/pia/event/rizin49/" }
+    ],
+    "ppvServices": [
+      {
+        "name": "ABEMA",
+        "url": "https://abema.tv/video/title/rizin49",
+        "price": 2500,
+        "isSubscription": false
+      },
+      {
+        "name": "U-NEXT",
+        "url": "https://video.unext.jp/title/rizin49",
+        "price": 2990,
+        "isSubscription": true
+      }
+    ]
+  }
+]
